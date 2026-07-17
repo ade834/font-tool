@@ -1,0 +1,19 @@
+# Client orders and deliverables
+orders/
+
+# Local settings (studio name), see settings.example.json
+settings.json
+
+# Client brand assets
+BestBuzzFONT.ttf
+BestBuzzFONT_source.png
+SVG/
+SVG_renamed/
+preview.png
+
+# Generated output
+MyFont.ttf
+
+# Python
+__pycache__/
+*.pyc
